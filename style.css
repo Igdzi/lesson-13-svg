@@ -1,0 +1,42 @@
+.svg-elements {
+  margin: 40px 0 0 40px;
+  display: flex;
+  gap: 40px;
+}
+
+.square {
+  fill: rgb(69, 69, 247);
+  stroke: rgb(19, 19, 244);
+  stroke-width: 5;
+}
+
+.rectangle {
+  fill: rgb(69, 197, 247);
+  stroke: rgb(17, 170, 230);
+  stroke-width: 5;
+}
+
+.circle {
+  fill: rgb(69, 247, 182);
+  stroke: rgb(17, 223, 147);
+  stroke-width: 5;
+}
+
+.ellipse {
+  fill: rgb(241, 211, 128);
+  stroke: rgb(197, 149, 18);
+  stroke-width: 5;
+  animation: colorChange 1.5s infinite alternate;
+}
+
+@keyframes colorChange {
+  from {
+    fill: rgb(241, 211, 128);
+    stroke: rgb(197, 149, 18);
+  }
+
+  to {
+    fill: rgb(147, 128, 241);
+    stroke: rgb(81, 52, 226);
+  }
+}
